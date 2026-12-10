@@ -33,10 +33,13 @@
   \par\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{5pt}}>{\raggedleft\arraybackslash}p{25mm}@{}}
     #1 & {\small #2}
   \end{tabularx}\par\addvspace{5pt}}
-\newcommand{\project}[2]{%
-  \par\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{10pt}}>{\raggedleft\arraybackslash}p{37mm}@{}}
-    #1 & {\small #2}
-  \end{tabularx}\par\addvspace{5pt}}
+% Title and date share a baseline; institution and contribution follow together.
+\newcommand{\entry}[4]{%
+  \par\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{5pt}}r@{}}
+    \textbf{#1} & {\small #2}
+  \end{tabularx}\par\nobreak
+  {\small\raggedright #3\par}\nobreak
+  {\raggedright #4\par}\addvspace{9pt}}
 \newcommand{\paper}[4]{%
   \par\noindent{\raggedright\textbf{\href{#1}{#2}}\par}%
   \nobreak #3\par\nobreak{\small #4\par}\addvspace{5pt}}
