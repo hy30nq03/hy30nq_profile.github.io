@@ -1,168 +1,77 @@
 % !TEX root = cv-ko.tex
 % !TEX program = xelatex
-% Korean CV content. Edit this file for wording, dates, and entries.
-\def\cvpdftitle{hy30nq | 보안 연구 CV}
-\def\cvfooterlabel{hy30nq · 보안 연구 CV}
-\def\cvupdated{2026년 10월 업데이트}
 \input{cv-style.tex}
-
 \begin{document}
-\sffamily
+\koreanfont
+\cvheader{이현규}{https://hy30nq.com/cv-en.pdf}{English CV}{ko}
+\cvsection{학력 및 소속}
+\dated{\textbf{고려대학교 대학원} 인공지능사이버보안학과 석사과정 합격}{2027학년도 전기}
+\dated{\textbf{고려대학교} 인공지능사이버보안학과 학사과정\newline 개인정보보호융합전공 · 학·석사 연계과정}{2023--현재}
+\dated{과학기술전문사관 제3기 후보생}{현재}
+SeeCure Lab · KUality · Knights of the SPACE · RubiyaLab\par
 
-\cvheader{이현규}
-
-% =============================================================================
-% 소속
-% =============================================================================
-\sectiontitle{소속}{Affiliations}
-
-\compactentry{2023--현재}
-  {\textbf{고려대학교 인공지능사이버보안학과}}
-  {개인정보보호융합전공 · 학·석사 연계과정생}
-
-\compactentry{현재}
-  {\textbf{과학기술전문사관 제3기 후보생}}
-  {Science \& Technology Specialist Officer Program}
-
-\compactentry{}
-  {\textbf{SeeCure Lab · KUality · Knights of the SPACE · Rubiyalab}}
-  {Security Research \& CTF Communities}
-
-% =============================================================================
-% 논문
-% =============================================================================
-\sectiontitle{논문}{Publication}
-
-\entry{2026}
+\cvsection{논문 및 학술대회}
+\paper{https://easychair.org/smart-program/MobiSec2026/2026-12-16.html\#talk:333381}
+  {Measuring AI Agent Capabilities for Proactive Cyber Defense Under Varying Information Access Conditions}
+  {\textbf{이현규}·이준용·김누리한(공동 제1저자), 강정민}
+  {MobiSec 2026 · 포스터 채택 · 12월 16일 발표 예정}
+\paper{https://www.cisc.or.kr/custom/custom}
   {MCP 관리 API의 접근통제 취약점 분석 및 검증연구: Dify MCP 사례}
-  {이준용·이현규·김누리한(공동 제1저자), 강정민 · 한국정보보호학회 동계학술대회(CISC-W 2026)}
-  {Dify MCP 관리 API의 역할 검증 누락을 분석하고, 원본과 역할 검증을 추가한 환경의 API 응답 및 저장 데이터 변화를 비교·검증했습니다.}
+  {이준용·\textbf{이현규}·김누리한(공동 제1저자), 강정민}
+  {한국정보보호학회 동계학술대회(CISC-W 2026) · 10월 28일 · 세션 4-A · 논문 315}
 
-% =============================================================================
-% 수상: 이 섹션에만 링크 사용
-% =============================================================================
-\sectiontitle{수상}{Awards}
+\cvsection{취약점 제보}
+\dated{\textbf{\href{https://www.zerodayinitiative.com/advisories/upcoming/}{ZDI-CAN-30890}} · Anysphere · 김누리한(HanTul)과 공동 발견\newline ZDI 공개 예정 목록 · CVSS 7.8}{2026}
+\dated{\textbf{\href{https://www.cve.org/CVERecord?id=CVE-2025-49336}{CVE-2025-49336}} · WordPress Pondol BBS 저장형 XSS\newline Patchstack 제보 · 발견자 hy30nq}{2025 제보}
+\dated{\textbf{\href{https://www.zerodayinitiative.com/advisories/ZDI-24-1640/}{CVE-2024-11950}} · XnSoft XnView Classic RWZ 정수 언더플로우\newline 독립 연구 · ZDI-24-1640}{2024}
 
-\compactentry{2025}
-  {\href{https://security.korea.ac.kr/m06_04/59}{\textbf{장려상} · 제2회 개인정보보호·보안 정책 아이디어 공모전}}
-  {고려대학교 정보보호대학원}
+\cvsection{수상 및 연구 지원}
+\dated{\textbf{BK21 대학원혁신지원사업 우수 학부연구생} 지원 대상자 선발 · 고려대학교}{2026}
+\dated{\href{https://security.korea.ac.kr/m06_04/59}{장려상 · 제2회 개인정보보호·보안 정책 아이디어 공모전}}{2025}
+\dated{\href{https://blog.naver.com/kisiaedu/223785868393}{한국정보보호산업협회장상(우수상) · AI보안 기술개발 참여수기 공모전}}{2024}
+\dated{\href{https://www.kisia.or.kr/talent_support/education_business/ai_security_technology_development/}{과학기술정보통신부 장관상 · KISIA AI보안 기술개발 교육과정 최우수 수료생}}{2024}
+\dated{\href{https://www.boannews.com/media/view.asp?idx=132213}{과학기술정보통신부 장관상(1위) · KISIA 정보보호 개발자 해커톤}}{2024}
+\dated{\href{https://hackingcamp.org/page/history.html?season=29}{CTF 우승 · 제29회 하계 해킹캠프} · 팀 고민중독}{2024}
+\dated{\href{https://www.msit.go.kr/bbs/view.do?sCode=user\&mId=113\&mPid=238\&bbsSeqNo=94\&nttSeqNo=3184227}{과학기술정보통신부 장관 인증서 · 화이트햇 스쿨 1기 Top 20}}{2024}
 
-\compactentry{2024}
-  {\href{https://blog.naver.com/kisiaedu/223785868393}{\textbf{우수상 · 한국정보보호산업협회장상} · AI보안 기술개발 참여수기 공모전}}
-  {한국정보보호산업협회}
-
-\compactentry{2024}
-  {\href{https://www.kisia.or.kr/talent_support/education_business/ai_security_technology_development/}{\textbf{과학기술정보통신부 장관상 · 최우수 수료생} · KISIA AI보안 기술개발 교육과정}}
-  {교육·실습·프로젝트 종합 평가}
-
-\compactentry{2024}
-  {\href{https://www.boannews.com/media/view.asp?idx=132213\&direct=mobile}{\textbf{1등 · 과학기술정보통신부 장관상} · KISIA 정보보호 개발자 해커톤}}
-  {크롬 확장 프로그램 기반 악성 URL 탐지 서비스}
-
-\compactentry{2024}
-  {\href{https://www.msit.go.kr/bbs/view.do?sCode=user\&mId=113\&mPid=238\&bbsSeqNo=94\&nttSeqNo=3184227}{\textbf{Top 20 · 과학기술정보통신부 장관 인증서} · 화이트햇 스쿨 1기}}
-  {320명 중 상위 20인}
-
-% =============================================================================
-% CTF 본선 참가
-% =============================================================================
-\sectiontitle{CTF 본선 참가}{CTF Finals}
-
-\begin{cvlist}
-  \item \textbf{2026 · DEF CON 34 CTF} · 본선 진출 · Team SSS
-  \item \textbf{2026 · Black Hat MEA CTF} · 본선 진출
-  \item \textbf{2025 · 화이트햇콘테스트} · 본선 진출 · 예선 5위 · Team KUality
-  \item \textbf{2025 · Black Hat MEA CTF} · 본선 진출 · 예선 41위 · Team PPU-AENG Overflow
-\end{cvlist}
-
-% =============================================================================
-% CTF 출제: 항목은 최신순으로 한 줄씩 추가
-% =============================================================================
-\sectiontitle{CTF 출제}{Challenge Authoring \& Operations}
-
-\begin{cvlist}
-  \item \textbf{2026 · KCTF 2026 (KUality)} · 문제 출제 · Liberation Signal 1--3
-  \item \textbf{2026 · CSKWS 연합 세미나 CTF} · 대회 운영 및 문제 출제 · Ghost Display, Black Cache
-  \item \textbf{2026 · 핵테온 세종 초·중·고 사이버보안 한마당} · CTF 운영 및 문제 출제
-  \item \textbf{2026.08 · 정보보호 실무기초 교육과정} · 기초 과정 교육 및 Mini CTF 운영
-  \item \textbf{2026.02 · INC0GNITO FESTIVAL CTF} · 대회 운영 및 예선·본선 문제 출제 · Project Incoherence
-  \item \textbf{2026.02 · 제5회 한양 해킹방어대회 HCTF with HSPACE} · 문제 출제
-  \item \textbf{2025.08 · SSD CTF} · 문제 출제
-\end{cvlist}
+\cvsection{CTF 본선}
+\dated{\textbf{\href{https://ctftime.org/event/3509/}{Qiangwang 국제 사이버 모방방어 챌린지}} · RubiyaLab Expeditions\newline 난징 본선 41위 · 예선 287팀 중 13위}{2026}
+\dated{\textbf{화이트햇 콘테스트} · 대학생부 본선 참가 · 팀 스페이스를 가져가}{2026}
+\dated{\textbf{Black Hat MEA CTF} · 본선 진출 · 결선 2027년으로 연기}{2026}
+\dated{\textbf{DEF CON 34 CTF} · 본선 9위 · 예선 7위 · Team SSS}{2026}
+\dated{\textbf{화이트햇 콘테스트} · 본선 진출 · 예선 5위 · Team KUality}{2025}
+\dated{\textbf{Black Hat MEA CTF} · 본선 진출 · 예선 41위 · Team PPU-AENG Overflow}{2025}
 
 \newpage
+\cvsection{주요 프로젝트}
+\project{CipherSpectrum · TLS 1.3 암호화 트래픽 조기 분류}{실험 설계·분석}
+\project{\href{https://github.com/hy30nq/work-experience-2026}{PrivacyGate · AI 코딩 도구용 로컬 민감정보 검사}}{개발}
+\project{AI 시스템 대상 적대적 공격·사고 추적 기술 연구}{참여 연구원}
+\project{원격 장비관리 통신 프로토콜 보안성 분석(TR-069) II}{참여 연구원}
+\project{Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화}{참여 연구원}
+\project{AI IDE 보안 강화를 위한 Tool/MCP 호출 게이트웨이 기반 방어 방법론}{취약점 분석·방어 설계}
+\project{HSPACE 침투 테스트 교육 콘텐츠}{콘텐츠 개발}
+\project{실전 버그바운티 사례 기반 CTF 플랫폼}{백엔드 개발}
+\project{WordPress 플러그인 취약점 분석 자동화}{SQL 인젝션 분석 모듈 개발}
+\project{AI 기반 악성 URL 분류기}{프론트엔드·데이터 전처리}
 
-% =============================================================================
-% 프로젝트
-% =============================================================================
-\sectiontitle{프로젝트}{Selected Projects}
+\cvsection{교육 및 멘토링}
+\dated{\textbf{충청정보보호클러스터} · 재직자 웹 취약점 분석 실무 강사\newline \href{https://github.com/hy30nq/sejong-nuri-lab-jsp}{세종누리 JSP/WildFly 실습 환경 개발}}{2026.11.19}
+\dated{\textbf{충청정보보호클러스터} · 정보보호 실무기초 2회차 강사}{2026.10.29}
+\dated{\textbf{충청정보보호클러스터} · 정보보호 실무기초 1회차 강사·Mini CTF 운영}{2026.08}
+\dated{\textbf{KITRI 화이트햇 스쿨} · 3기 조교}{2025.03--08}
+\dated{\textbf{KnockOn} · 웹 보안 및 취약점 분석 Q\&A 멘토}{2024.06--현재}
 
-\compactentry{2026--현재}
-  {\textbf{AI 시스템 대상 적대적 공격·사고 추적 기술 연구}}
-  {참여 연구원 · 수행 중}
+\cvsection{CTF 출제 및 운영}
+\dated{\textbf{강원지역 사이버보안 해킹방어대회} · 예선 3문제, 본선 3문제 출제}{2026}
+\dated{\textbf{KCTF} · 문제 출제 · Liberation Signal 1--3}{2026}
+\dated{\textbf{CSKWS 연합 세미나 CTF} · 운영 및 출제 · Ghost Display, Black Cache}{2026}
+\dated{\textbf{핵테온 세종 초·중·고 사이버보안 한마당} · CTF 운영 및 출제}{2026}
+\dated{\textbf{INC0GNITO FESTIVAL CTF} · 운영 및 예선·본선 출제 · Project Incoherence}{2026.02}
+\dated{\textbf{제5회 한양 해킹방어대회 HCTF with HSPACE} · 문제 출제}{2026.02}
+\dated{\textbf{SSD CTF} · 문제 출제}{2025.08}
 
-\compactentry{2026--현재}
-  {\textbf{원격 장비관리 통신 프로토콜 보안성 분석(TR-069) II}}
-  {참여 연구원 · 수행 중}
-
-\compactentry{2026--현재}
-  {\textbf{Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화}}
-  {참여 연구원 · 수행 중}
-
-\compactentry{2026}
-  {\textbf{AI IDE 보안 강화를 위한 Tool/MCP 호출 게이트웨이 기반 방어 방법론}}
-  {프로젝트 학기제 · Vulnerability Research}
-
-\compactentry{2025.06--07}
-  {\textbf{HSPACE 침투 테스트 교육 콘텐츠}}
-  {Content Developer · Knights of the SPACE}
-
-\compactentry{2025.06--08}
-  {\textbf{실전 버그바운티 사례 기반 CTF 플랫폼}}
-  {Backend Developer · FinderGap}
-
-\compactentry{2024}
-  {\textbf{WordPress 플러그인 취약점 분석 자동화}}
-  {고려대학교 인공지능사이버보안학과 학술제}
-
-\compactentry{2024}
-  {\textbf{AI 기반 악성 URL 분류기}}
-  {Frontend · Data Preprocessing · KISIA AI Security Network}
-
-% =============================================================================
-% CVE
-% =============================================================================
-\sectiontitle{취약점 제보}{Vulnerability Disclosure}
-
-\compactentry{2026}
-  {\textbf{ZDI-CAN-30890 · Anysphere · 공개 예정}}
-  {김누리한(HanTul)과 공동 발견 · ZDI 표기 CVSS 7.8}
-
-\entry{2024}
-  {CVE-2024-11950 · XnSoft XnView Classic RWZ 정수 언더플로우}
-  {Independent Vulnerability Research · ZDI-24-1640 · High Severity}
-  {조작된 RWZ 파일 처리 과정의 정수 언더플로우와 메모리 손상을 분석·재현하고 책임 있게 보고했습니다.
-   해당 취약점은 원격 코드 실행 영향으로 ZDI 권고문과 CVE로 공개되었습니다.}
-
-% =============================================================================
-% 기타
-% =============================================================================
-\sectiontitle{기타}{Other}
-
-\compactentry{2025.03--08}
-  {\textbf{KITRI 화이트햇 스쿨 3기 조교}}
-  {실습·중간발표 운영 및 학습자 피드백 지원}
-
-\compactentry{2024.06--현재}
-  {\textbf{KnockOn Q\&A 멘토}}
-  {웹 보안·취약점 분석 학습 지원}
-
-\compactentry{2024}
-  {\textbf{정보처리기능사}}
-  {국가기술자격}
-
-\compactentry{}
-  {\textbf{언어} · 한국어(모국어) · 영어(읽기·쓰기) · 중국어(HSK 4급, HSKK 초급)}
-  {Languages}
-
+\cvsection{자격 및 언어}
+\dated{정보처리기능사}{2024}
+한국어(모국어) · 영어(읽기·쓰기) · 중국어(HSK 4급, HSKK 초급)
 \end{document}

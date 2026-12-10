@@ -1,167 +1,76 @@
 % !TEX root = cv-en.tex
 % !TEX program = xelatex
-% English CV content. Edit this file for wording, dates, and entries.
-\def\cvpdftitle{hy30nq | Security Research CV}
-\def\cvfooterlabel{hy30nq · Security Research CV}
-\def\cvupdated{Updated October 2026}
 \input{cv-style.tex}
-
 \begin{document}
-\sffamily
+\cvheader{Hyeon-gyu Lee}{https://hy30nq.com/cv.pdf}{\hangul{한국어 CV}}{en}
+\cvsection{Education and Affiliations}
+\dated{\textbf{Korea University Graduate School}, admitted to the master's program in AI Cybersecurity}{Spring 2027}
+\dated{\textbf{Korea University}, undergraduate program in AI Cybersecurity\newline Privacy and Security Convergence · Integrated B.S.--M.S. track}{2023--present}
+\dated{Science and Technology Specialist Officer Program, Cohort 3 candidate}{Current}
+SeeCure Lab · KUality · Knights of the SPACE · RubiyaLab\par
 
-\cvheader{Hyeon-gyu Lee}
-
-% =============================================================================
-% Affiliations
-% =============================================================================
-\sectiontitle{Affiliations}{Education \& Communities}
-
-\compactentry{2023--Present}
-  {\textbf{Korea University · AI Cybersecurity}}
-  {Integrated B.S.-M.S. Program · Privacy \& Security Convergence}
-
-\compactentry{Present}
-  {\textbf{Science \& Technology Specialist Officer Program Candidate}}
-  {Cohort 3}
-
-\compactentry{}
-  {\textbf{SeeCure Lab · KUality · Knights of the SPACE · Rubiyalab}}
-  {Security Research \& CTF Communities}
-
-% =============================================================================
-% Publication
-% =============================================================================
-\sectiontitle{Publication}{Research Paper}
-
-\entry{2026}
+\cvsection{Papers and Conference Posters}
+\paper{https://easychair.org/smart-program/MobiSec2026/2026-12-16.html\#talk:333381}
+  {Measuring AI Agent Capabilities for Proactive Cyber Defense Under Varying Information Access Conditions}
+  {\textbf{Hyeon-Gyu Lee}, Jun-Yong Lee, Nurihan Kim (co-first authors), and Jungmin Kang}
+  {MobiSec 2026 · Accepted poster · Scheduled for December 16}
+\paper{https://www.cisc.or.kr/custom/custom}
   {Analysis and Validation of Access Control Vulnerabilities in MCP Management APIs: A Dify MCP Case Study}
-  {Jun-Yong Lee, Hyeongyu Lee, Nurihan Kim (co-first authors); Jungmin Kang · CISC-W 2026}
-  {Analyzed missing role checks in Dify MCP management APIs and compared API responses and stored state between the original and role-protected implementations.}
+  {Jun-Yong Lee, \textbf{Hyeongyu Lee}, Nurihan Kim (co-first authors), and Jungmin Kang}
+  {CISC-W 2026 · October 28 · Session 4-A · Paper 315}
 
-% =============================================================================
-% Awards: hyperlinks are used only in this section
-% =============================================================================
-\sectiontitle{Awards}{Recognition}
+\cvsection{Vulnerability Disclosures}
+\dated{\textbf{\href{https://www.zerodayinitiative.com/advisories/upcoming/}{ZDI-CAN-30890}} · Anysphere · Co-discovered with Nurihan Kim (HanTul)\newline Pending public disclosure · ZDI CVSS 7.8}{2026}
+\dated{\textbf{\href{https://www.cve.org/CVERecord?id=CVE-2025-49336}{CVE-2025-49336}} · Stored XSS in WordPress Pondol BBS\newline Reported through Patchstack under the handle hy30nq}{Reported 2025}
+\dated{\textbf{\href{https://www.zerodayinitiative.com/advisories/ZDI-24-1640/}{CVE-2024-11950}} · Integer underflow in the XnView Classic RWZ parser\newline Independent research · ZDI-24-1640}{2024}
 
-\compactentry{2025}
-  {\href{https://security.korea.ac.kr/m06_04/59}{\textbf{Encouragement Prize} · Privacy \& Security Policy Idea Contest}}
-  {Korea University}
+\cvsection{Honors and Research Support}
+\dated{\textbf{BK21 Outstanding Undergraduate Researcher} · Selected for research support, Korea University}{2026}
+\dated{\href{https://security.korea.ac.kr/m06_04/59}{Encouragement Prize · 2nd Privacy and Security Policy Idea Contest}}{2025}
+\dated{\href{https://blog.naver.com/kisiaedu/223785868393}{KISIA Chairman's Award (Excellence Award) · AI Security Essay Contest}}{2024}
+\dated{\href{https://www.kisia.or.kr/talent_support/education_business/ai_security_technology_development/}{Minister of Science and ICT Award · Top Graduate, KISIA AI Security Program}}{2024}
+\dated{\href{https://www.boannews.com/media/view.asp?idx=132213}{Minister of Science and ICT Award (1st place) · KISIA Security Developer Hackathon}}{2024}
+\dated{\href{https://hackingcamp.org/page/history.html?season=29}{CTF Winner · 29th Summer Hacking Camp} · Team \hangul{고민중독}}{2024}
+\dated{\href{https://www.msit.go.kr/bbs/view.do?sCode=user\&mId=113\&mPid=238\&bbsSeqNo=94\&nttSeqNo=3184227}{Minister of Science and ICT Certificate · Top 20, WhiteHat School Cohort 1}}{2024}
 
-\compactentry{2024}
-  {\href{https://blog.naver.com/kisiaedu/223785868393}{\textbf{Excellence Award · KISIA Chairman's Award} · AI Security Essay Contest}}
-  {KISIA}
-
-\compactentry{2024}
-  {\href{https://www.kisia.or.kr/talent_support/education_business/ai_security_technology_development/}{\textbf{Minister of Science and ICT Award · Top Graduate} · KISIA AI Security Program}}
-  {Top overall evaluation}
-
-\compactentry{2024}
-  {\href{https://www.boannews.com/media/view.asp?idx=132213\&direct=mobile}{\textbf{Grand Prize (1st) · Minister of Science and ICT Award} · KISIA Hackathon}}
-  {Malicious-URL detection extension}
-
-\compactentry{2024}
-  {\href{https://www.msit.go.kr/bbs/view.do?sCode=user\&mId=113\&mPid=238\&bbsSeqNo=94\&nttSeqNo=3184227}{\textbf{Top 20 · Minister of Science and ICT Certificate} · WhiteHat School}}
-  {Cohort 1 · Top 20 of 320}
-
-% =============================================================================
-% CTF finals
-% =============================================================================
-\sectiontitle{CTF Finals}{Competition Results}
-
-\begin{cvlist}
-  \item \textbf{2026 · DEF CON 34 CTF} · Finalist · Team SSS
-  \item \textbf{2026 · Black Hat MEA CTF} · Finalist
-  \item \textbf{2025 · WhiteHat Contest} · Finalist · 5th in the qualifier · Team KUality
-  \item \textbf{2025 · Black Hat MEA CTF} · Finalist · 41st in the qualifier · Team PPU-AENG Overflow
-\end{cvlist}
-
-% =============================================================================
-% CTF challenge authoring: add one bullet per event, newest first
-% =============================================================================
-\sectiontitle{CTF Challenge Authoring}{Operations \& Review}
-
-\begin{cvlist}
-  \item \textbf{2026 · KCTF 2026 (KUality)} · Challenge authoring · Liberation Signal 1--3
-  \item \textbf{2026 · CSKWS Joint Seminar CTF} · Event operations and challenge authoring · Ghost Display, Black Cache
-  \item \textbf{2026 · HACKTHEON Sejong Student Cybersecurity Festival} · CTF operations and challenge authoring
-  \item \textbf{Aug 2026 · Information Security Fundamentals Program} · Introductory instruction and Mini CTF operations
-  \item \textbf{Feb 2026 · INC0GNITO FESTIVAL CTF} · Operations and challenge authoring · Project Incoherence
-  \item \textbf{Feb 2026 · 5th Hanyang Hacking Defense Contest, HCTF with HSPACE} · Challenge authoring
-  \item \textbf{Aug 2025 · SSD CTF} · Challenge authoring
-\end{cvlist}
+\cvsection{CTF Finals}
+\dated{\textbf{\href{https://ctftime.org/event/3509/}{9th Qiangwang International Elite Challenge on Cyber Mimic Defense}}\newline RubiyaLab Expeditions · 41st in Nanjing finals · 13th of 287 teams in qualifiers}{2026}
+\dated{\textbf{WHITEHAT Contest} · University division finalist · Team \hangul{스페이스를 가져가}}{2026}
+\dated{\textbf{Black Hat MEA CTF} · Qualified for the finals, postponed to 2027}{2026}
+\dated{\textbf{DEF CON 34 CTF} · 9th in finals · 7th in qualifiers · Team SSS}{2026}
+\dated{\textbf{WhiteHat Contest} · Finalist · 5th in qualifiers · Team KUality}{2025}
+\dated{\textbf{Black Hat MEA CTF} · Finalist · 41st in qualifiers · Team PPU-AENG Overflow}{2025}
 
 \newpage
+\cvsection{Selected Projects}
+\project{CipherSpectrum · Early Classification of Encrypted TLS 1.3 Traffic}{Experiment design and analysis}
+\project{\href{https://github.com/hy30nq/work-experience-2026}{PrivacyGate · Local Sensitive Data Checks for AI Coding Tools}}{Developer}
+\project{Adversarial Attacks and Incident Traceability for AI Systems}{Research team member}
+\project{Security Analysis of Remote Device Management Protocols (TR-069) II}{Research team member}
+\project{AI-Based Threat Scenario Prediction from Threat Actor Campaigns and Countermeasure Development with MITRE D3FEND}{Research team member}
+\project{Tool/MCP Call Gateway for Securing AI IDEs}{Security analysis and defense design}
+\project{HSPACE Penetration Testing Curriculum}{Curriculum developer}
+\project{CTF Platform Based on Bug Bounty Cases}{Backend developer}
+\project{Automated WordPress Plugin Vulnerability Analysis}{SQL injection module developer}
+\project{AI-Based Malicious URL Classifier}{Frontend and data preprocessing}
 
-% =============================================================================
-% Projects
-% =============================================================================
-\sectiontitle{Projects}{Security Engineering}
+\cvsection{Teaching and Mentoring}
+\dated{\textbf{Chungcheong Information Security Cluster} · Web security instructor, professional training program\newline Developed the \href{https://github.com/hy30nq/sejong-nuri-lab-jsp}{Sejong Nuri JSP/WildFly teaching lab}.}{Nov 19, 2026}
+\dated{\textbf{Chungcheong Information Security Cluster} · Information Security Fundamentals instructor, second cohort}{Oct 29, 2026}
+\dated{\textbf{Chungcheong Information Security Cluster} · Fundamentals instructor and Mini CTF organizer, first cohort}{Aug 2026}
+\dated{\textbf{KITRI WhiteHat School} · Teaching assistant, Cohort 3}{Mar--Aug 2025}
+\dated{\textbf{KnockOn} · Q\&A mentor in web security and vulnerability analysis}{Jun 2024--present}
 
-\compactentry{2026--Present}
-  {\textbf{Adversarial Attacks and Incident Traceability for AI Systems}}
-  {Participating Researcher · Ongoing}
+\cvsection{CTF Challenge Authoring and Operations}
+\dated{\textbf{Gangwon Cybersecurity Hacking Defense Competition} · Wrote three qualifier challenges and three finals challenges}{2026}
+\dated{\textbf{KCTF} · Challenge author, Liberation Signal 1--3}{2026}
+\dated{\textbf{CSKWS Joint Seminar CTF} · Organizer and author, Ghost Display and Black Cache}{2026}
+\dated{\textbf{HACKTHEON Sejong Student Cybersecurity Festival} · CTF organizer and author}{2026}
+\dated{\textbf{INC0GNITO FESTIVAL CTF} · Organizer and author for qualifiers and finals, Project Incoherence}{Feb 2026}
+\dated{\textbf{5th Hanyang Hacking Defense Contest (HCTF with HSPACE)} · Challenge author}{Feb 2026}
+\dated{\textbf{SSD CTF} · Challenge author}{Aug 2025}
 
-\compactentry{2026--Present}
-  {\textbf{Security Analysis of Remote Device-Management Protocols (TR-069) II}}
-  {Participating Researcher · Ongoing}
-
-\compactentry{2026--Present}
-  {\textbf{AI-Based Future-Threat Scenario Prediction from Threat-Actor Campaigns and MITRE D3FEND-Based Countermeasure Enhancement}}
-  {Participating Researcher · Ongoing}
-
-\compactentry{2026}
-  {\textbf{Tool/MCP Call Gateway for Securing AI IDEs}}
-  {Project Semester · Vulnerability Research}
-
-\compactentry{Jun--Jul 2025}
-  {\textbf{HSPACE Penetration-Testing Curriculum}}
-  {Content Developer · Knights of the SPACE}
-
-\compactentry{Jun--Aug 2025}
-  {\textbf{CTF Platform Based on Real Bug-Bounty Cases}}
-  {Backend Developer · FinderGap}
-
-\compactentry{2024}
-  {\textbf{Automated WordPress Plugin Vulnerability Analysis}}
-  {Korea University AI Cybersecurity Symposium}
-
-\compactentry{2024}
-  {\textbf{AI-Powered Malicious URL Classifier}}
-  {Frontend · Data Preprocessing · KISIA AI Security Network}
-
-% =============================================================================
-% CVE
-% =============================================================================
-\sectiontitle{Vulnerability Disclosure}{ZDI / CVE}
-
-\compactentry{2026}
-  {\textbf{ZDI-CAN-30890 · Anysphere · Pending public disclosure}}
-  {Co-discovered with Nurihan Kim (HanTul) · ZDI-listed CVSS 7.8}
-
-\entry{2024}
-  {CVE-2024-11950 · XnSoft XnView Classic RWZ Integer Underflow}
-  {Independent Vulnerability Research · ZDI-24-1640 · High Severity}
-  {Discovered and disclosed an RWZ parser integer underflow and memory corruption. ZDI published the issue as CVE-2024-11950 with remote-code-execution impact.}
-
-% =============================================================================
-% Other
-% =============================================================================
-\sectiontitle{Other}{Additional Experience}
-
-\compactentry{Mar--Aug 2025}
-  {\textbf{Teaching Assistant · KITRI WhiteHat School Cohort 3}}
-  {Labs, presentations, and feedback}
-
-\compactentry{2024--Present}
-  {\textbf{KnockOn Q\&A Mentor}}
-  {Web security and vulnerability-analysis practice}
-
-\compactentry{2024}
-  {\textbf{Information Processing Craftsman}}
-  {National Technical Qualification}
-
-\compactentry{}
-  {\textbf{Languages} · Korean (native) · English (reading/writing) · Chinese (HSK 4, HSKK Elementary)}
-  {Languages}
-
+\cvsection{Credentials and Languages}
+\dated{Information Processing Craftsman · Korean national technical qualification}{2024}
+Korean (native) · English (reading and writing) · Chinese (HSK 4, HSKK Elementary)
 \end{document}

@@ -5,10 +5,10 @@
 
 - Email: hy30nq@gmail.com
 - Website: [hy30nq.com](https://hy30nq.com)
-- GitHub: [github.com/hy30nq03](https://github.com/hy30nq03)
+- GitHub: [연구·개발 계정](https://github.com/hy30nq) · [포트폴리오 계정](https://github.com/hy30nq03)
 - Blog: [hyeonql.tistory.com](https://hyeonql.tistory.com)
 - Instagram: [@hy30nq](https://www.instagram.com/hy30nq)
-- CV: [한국어](./cv.pdf) · [English](./cv-en.pdf)
+- CV: [English (default)](https://hy30nq.com/cv-en.pdf) · [한국어 PDF](https://hy30nq.com/cv.pdf)
 
 ## 주요 소속
 
@@ -22,7 +22,8 @@
 
 ## 논문
 
-- 이준용·이현규·김누리한(공동 제1저자), 강정민. **「MCP 관리 API의 접근통제 취약점 분석 및 검증연구: Dify MCP 사례」**. 2026 한국정보보호학회 동계학술대회(CISC-W 2026).
+- **Measuring AI Agent Capabilities for Proactive Cyber Defense Under Varying Information Access Conditions**. 이현규·이준용·김누리한(공동 제1저자), 강정민. MobiSec 2026 포스터 채택, 12월 16일 발표 예정. [학회 프로그램](https://easychair.org/smart-program/MobiSec2026/2026-12-16.html#talk:333381)
+- **MCP 관리 API의 접근통제 취약점 분석 및 검증연구: Dify MCP 사례**. 이준용·이현규·김누리한(공동 제1저자), 강정민. CISC-W 2026, 10월 28일 세션 4-A, 논문 315. [학회 프로그램](https://www.cisc.or.kr/custom/custom)
 
 ## 수상
 
@@ -37,13 +38,16 @@
 - **과학기술정보통신부 장관상 · 최우수 수료생** · [KISIA AI보안 기술개발 교육과정](https://www.kisia.or.kr/talent_support/education_business/ai_security_technology_development/) · 2024.12.20
 - **1등 · 과학기술정보통신부 장관상** · [제2회 KISIA 정보보호 개발자 해커톤](https://www.boannews.com/media/view.asp?idx=132213&direct=mobile) · 2024.08.21
   - 크롬 확장 프로그램 기반 악성 URL 탐지 서비스 개발
+- **CTF 우승** · 제29회 하계 해킹캠프 · 팀 고민중독 · 2024.08. [대회 기록](https://hackingcamp.org/page/history.html?season=29)
 - **Top 20 · 과학기술정보통신부 장관 인증서** · [KITRI 화이트햇 스쿨 1기](https://www.msit.go.kr/bbs/view.do?sCode=user&mId=113&mPid=238&bbsSeqNo=94&nttSeqNo=3184227) · 2024.03.22
   - 전체 320명 중 상위 20인 선정
 
 ## CTF 본선 참가
 
-- **DEF CON 34 CTF** · 본선 진출 · Team SSS · 2026
-- **Black Hat MEA CTF 2026** · 본선 진출
+- **제9회 Qiangwang 국제 사이버 모방방어 챌린지** · 난징 본선 41위 · 예선 287팀 중 13위 · RubiyaLab Expeditions · 2026. [본선](https://ctftime.org/event/3509/) · [예선](https://ctftime.org/event/3459/)
+- **화이트햇 콘테스트 2026** · 대학생부 본선 참가 · 팀 스페이스를 가져가
+- **Black Hat MEA CTF 2026** · 본선 진출 · 결선 2027년으로 연기
+- **DEF CON 34 CTF** · 본선 9위 · 예선 7위 · Team SSS · 2026. [대회 기록](https://www.youtube.com/watch?v=WKoWNNa3VM4)
 - **화이트햇콘테스트 2025** · 본선 진출 · 예선 5위 · Team KUality
 - **Black Hat MEA CTF 2025** · 본선 진출 · 예선 41위 · Team PPU-AENG Overflow
 
@@ -51,6 +55,7 @@
 
 ### 2026
 
+- **강원지역 사이버보안 해킹방어대회** · 예선 3문제 및 본선 3문제 출제 · 2026.10.31 본선
 - **KCTF 2026 · KUality** · 문제 출제
   - **Liberation Signal 1–3 · REV**: `dawn_courier`, `taegeuk_relay`, `liberation_voice`로 이어지는 3단계 Linux x86-64 리버싱 문제를 출제했습니다.
   - 각 단계의 정답과 전달값이 다음 바이너리의 입력·복호화 키가 되는 연쇄 구조를 설계하고, 생성기·공식 풀이·재현 가능한 빌드 및 검수 절차를 구성했습니다.
@@ -76,94 +81,34 @@
 
 ### 2026
 
-#### 현재 수행 연구과제
-
-- **AI 시스템 대상 적대적 공격·사고 추적 기술 연구** · 참여 연구원 · 수행 중
-  - AI 시스템을 대상으로 한 적대적 공격과 관련 사고를 추적하는 보안 기술을 연구하고 있습니다.
-- **원격 장비관리 통신 프로토콜 보안성 분석(TR-069) II** · 참여 연구원 · 수행 중
-  - 라우터 펌웨어와 CWMP 기반 원격 관리 기능의 공격 표면을 분석하고, 정적·동적 분석 및 격리된 재현 환경을 통해 보안성을 검증하고 있습니다.
-- **Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화** · 참여 연구원 · 수행 중
-  - 위협 행위자 캠페인 정보를 기반으로 미래 위협 시나리오를 예측하고, MITRE D3FEND 지식체계와 연계한 대응 기법을 연구하고 있습니다.
-
-#### AI IDE 보안 강화를 위한 Tool/MCP 호출 게이트웨이 기반 방어 방법론
-
-- 구분: 고려대학교 프로젝트 학기제
-- 역할: 취약점 분석 · 재현 환경 및 PoC 개발 · 방어 방법론 설계
-- Cursor IDE v3.1.10–v3.1.15의 프로젝트 Hook 설정을 분석해, 비신뢰 워크스페이스에서도 `.cursor/hooks.json` 및 `.claude/settings.json`의 셸 명령이 신뢰 검증과 샌드박스 없이 실행되는 문제를 Windows 11 환경에서 재현했습니다.
-- 악성 프로젝트 구성, 재현 스크립트와 책임 있는 제보 문서를 정리했으며, 공개 확정 전인 연구 결과는 기존 CVE와 구분해 관리하고 있습니다.
-- 실제 공격 경로를 Verify(출처·신뢰 확인), Restrict(권한·샌드박스 제한), Log(실행 기록) 단계에 대응시켜 AI IDE용 Tool/MCP 호출 게이트웨이 방어 방법론을 설계했습니다.
-- 후속 연구로 공개 AI 코딩 에이전트 Hook 구성의 보안 성격과 코드 출처, 실패 정책을 재현 가능한 데이터셋과 정적·수동 분석으로 측정하고 있습니다.
+- **CipherSpectrum · TLS 1.3 암호화 트래픽 조기 분류** · 실험 설계·분석
+- **[PrivacyGate · AI 코딩 도구용 로컬 민감정보 검사](https://github.com/hy30nq/work-experience-2026)** · 개발
+- **AI 시스템 대상 적대적 공격·사고 추적 기술 연구** · 참여 연구원
+- **원격 장비관리 통신 프로토콜 보안성 분석(TR-069) II** · 참여 연구원
+- **Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화** · 참여 연구원
+- **AI IDE 보안 강화를 위한 Tool/MCP 호출 게이트웨이 기반 방어 방법론** · 취약점 분석·방어 설계
 
 ### 2025
 
-#### 실전 버그바운티 사례 기반 CTF 플랫폼
-
-- 기간: 2025.06.09–2025.08.01
-- 기관: FinderGap · 고용노동부 미래내일일경험사업
-- 역할: Backend Developer
-- 실제 버그바운티 사례를 재현 가능한 CTF 문제로 변환하는 교육 플랫폼의 백엔드를 구현했습니다.
-
-#### HSPACE 침투 테스트 교육 콘텐츠
-
-- 기간: 2025.06.09–2025.07.30
-- 기관: Knights of the SPACE
-- 역할: Content Developer
-- 입문자용 가상 쇼핑몰과 난이도별 침투 테스트 시나리오를 제작했습니다.
-- 반복 실행 가능한 실습 환경과 단계별 공격 흐름을 구성했습니다.
-- Repository: [SPACE-PENTEST](https://github.com/hspace-io/SPACE-PENTEST)
-
-#### BusinessH4C 레드팀 실습 환경
-
-- 기간: 2025.02.24–2025.06.22
-- Vagrant, Ansible, Docker를 활용해 레드팀 실습 환경을 설계·자동화했습니다.
-- SSH 터널링, 권한 상승, 침해 후 활동 등 다단계 공격 흐름과 방어 모듈을 실습했습니다.
+- **실전 버그바운티 사례 기반 CTF 플랫폼** · 백엔드 개발
+- **[HSPACE 침투 테스트 교육 콘텐츠](https://github.com/hspace-io/SPACE-PENTEST)** · 콘텐츠 개발
+- **BusinessH4C 레드팀 실습 환경** · 실습 환경 설계·자동화
 
 ### 2024
 
-#### WordPress 플러그인 취약점 분석 자동화
-
-- 고려대학교 인공지능사이버보안학과 학술제 프로젝트
-- WordPress 플러그인 자동 취약점 탐지 도구를 공동 개발했습니다.
-- SQL Injection 분석 모듈을 담당하고 구현 내용과 분석 결과를 발표했습니다.
-
-#### AI 기반 악성 URL 분류기
-
-- 기관: KISIA AI 보안 기술개발 네트워크반
-- 역할: Frontend · Data Preprocessing
-- 피싱 URL 데이터를 정제하고 모델 학습 파이프라인 구축에 참여했습니다.
-- 크롬 확장 프로그램 형태의 악성 URL 탐지 서비스 프론트엔드를 개발했습니다.
-- Repository: [kisia-project](https://github.com/racheliee/kisia-project)
-
-#### Earth CTF 플랫폼
-
-- 고려대학교 인공지능사이버보안학과 웹프로그래밍 프로젝트
-- CTF 웹 서비스의 전반적인 개발 과정에 참여했습니다.
-- Repository: [earth-ctf-site](https://github.com/hy30nq/earth-ctf-site)
-
-#### LAMP 스택 취약 실습 환경
-
-- KnockOn Elite Whitehacker Bootcamp 1st 프로젝트
-- 의도적으로 취약한 웹사이트를 구축하고 취약점 분석과 패치를 수행했습니다.
-- Repository: [myWebsiteWithKnock](https://github.com/hy30nq/myWebsiteWithKnock)
-
-#### Food AI 개인화 추천 솔루션 고도화
-
-- 고용노동부 일경험 프로젝트
-- 개인화 추천 솔루션 개선 프로젝트에 참여했습니다.
+- **WordPress 플러그인 취약점 분석 자동화** · SQL 인젝션 분석 모듈 개발
+- **[AI 기반 악성 URL 분류기](https://github.com/racheliee/kisia-project)** · 프론트엔드·데이터 전처리
+- **[Earth CTF 플랫폼](https://github.com/hy30nq/earth-ctf-site)** · 개발 참여
+- **[LAMP 스택 취약 실습 환경](https://github.com/hy30nq/myWebsiteWithKnock)** · 실습 환경 구축·보안 점검
+- **Food AI 개인화 추천 솔루션 고도화** · 추천 기능 개선 참여
 
 ### 2023–2024
 
-#### Windows 소프트웨어 버그헌팅
-
-- KITRI 화이트햇 스쿨 1기 프로젝트
-- Windows 소프트웨어 분석과 취약점 탐색을 수행했습니다.
+- **Windows 소프트웨어 버그헌팅** · 취약점 분석
 
 ### 2023
 
-#### API 기반 영화 추천 프로그램
-
-- 고려대학교 파이썬 프로그래밍 수업 프로젝트
-- 외부 API를 활용한 영화 추천 프로그램을 구현했습니다.
+- **API 기반 영화 추천 프로그램** · 개발
 
 ## CVE 및 취약점 연구
 
@@ -172,6 +117,10 @@
 - 대상 업체: Anysphere
 - 공동 발견: 김누리한(HanTul), 이현규(hy30nq)
 - [ZDI 공개 예정 목록](https://www.zerodayinitiative.com/advisories/upcoming/) 표기 CVSS: 7.8
+
+### CVE-2025-49336
+
+- WordPress Pondol BBS 플러그인 저장형 XSS · 2025년 Patchstack 제보 · 발견자 hy30nq. [Patchstack 제보 기록](https://patchstack.com/database/Wordpress/Plugin/pondol-bbs/vulnerability/wordpress-pondol-bbs-plugin-1-1-8-4-cross-site-scripting-xss-vulnerability) · [CVE 기록](https://www.cve.org/CVERecord?id=CVE-2025-49336)
 
 ### CVE-2024-11950
 
@@ -183,6 +132,8 @@
 
 ## 교육·멘토링
 
+- **충청정보보호클러스터 재직자 웹 취약점 분석 실무** · 강사 및 JSP/WildFly 실습 환경 개발 · 2026.11.19. [세종누리 실습 저장소](https://github.com/hy30nq/sejong-nuri-lab-jsp)
+- **충청정보보호클러스터 정보보호 실무기초 2회차** · 강사 · 2026.10.29
 - **정보보호 실무기초 교육과정 1회차** · 기초 과정 교육 및 Mini CTF 운영 · 2026.08.18–2026.08.20
   - 세종 지역 정보보호 입문자를 대상으로 진행된 3일·20시간 집중 교육과정입니다.
   - PC·서버·네트워크·웹 보안과 CTF·LLM 활용 기초를 교육하고 Mini CTF 운영과 문제 해설을 담당했습니다.
@@ -233,6 +184,7 @@
 
 ## 학력
 
+- **고려대학교 대학원 인공지능사이버보안학과** · 2027학년도 전기 석사과정 합격
 - **고려대학교 인공지능사이버보안학과** · 학사과정 · 2023–현재
 - **고려대학교 개인정보보호융합전공** · 2024–현재
 - **학·석사 연계과정생**
@@ -246,8 +198,9 @@
 - **영어** · 읽기·쓰기
 - **중국어** · HSK 4급 · HSKK 초급
 
-## 장학금
+## 장학금 및 연구 지원
 
+- **고려대학교 BK21 대학원혁신지원사업** · 우수 학부연구생 지원 대상자 선발 · 2026
 - **고려대학교 등록금 전액 장학금** · 2023, 2024, 2025
 - **수곡장학회 장학금** · 2024, 2025
 - **푸른등대 기부장학금 · 알리바바 코리아** · 2025
@@ -255,25 +208,15 @@
 - **고려대학교 KUPC 장학금**
 - **귀뚜라미 문화재단 장학금**
 
-## Résumé 저장소
+## CV 소스 및 배포
 
-저장소에는 LaTeX 원본만 관리하고 생성된 PDF는 커밋하지 않습니다.
+[hy30nq.com](https://hy30nq.com/)에서는 영문 CV가 열립니다. 두 PDF 상단에서 언어를 바꿀 수 있습니다.
 
-- `cv-ko.tex`: 한글 résumé
-- `cv-en.tex`: 영문 résumé
-- `cv-style.tex`: 공통 흑백 스타일
-- `cv.tex`: 사이트 기본 문서 선택
-- `index.html`: `hy30nq.com`에서 기본 PDF로 이동하는 진입 파일
+| 문서 | LaTeX 원본 | PDF |
+| --- | --- | --- |
+| English | [cv-en.tex](./cv-en.tex) | [cv-en.pdf](./cv-en.pdf) |
+| 한국어 | [cv-ko.tex](./cv-ko.tex) | [cv.pdf](./cv.pdf) · [cv-ko.pdf](./cv-ko.pdf) |
 
-### CI/CD
+두 문서는 [cv-style.tex](./cv-style.tex)의 서식을 공유합니다. LaTeX 원본과 PDF를 함께 관리하며, GitHub Actions가 Tectonic으로 문서를 빌드해 GitHub Pages에 배포합니다.
 
-`main` 브랜치에 변경사항을 푸시하면 GitHub Actions가 Noto CJK 글꼴과
-Tectonic 0.17.0을 사용해 `cv-ko.pdf`, `cv-en.pdf`, `cv.pdf`를
-임시 빌드한 뒤 GitHub Pages에 배포합니다. Pull request에서는 빌드만
-검증하고 배포하지 않습니다.
-
-GitHub Pages의 배포 소스는 저장소 설정에서 **GitHub Actions**로 지정해야 합니다.
-
----
-
-Last updated: September 2026
+2026년 12월 10일 업데이트

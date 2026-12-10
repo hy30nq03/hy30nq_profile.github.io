@@ -38,8 +38,8 @@ jobs:
       - name: Install Korean font
         run: |
           sudo apt-get update
-          sudo apt-get install --yes fonts-noto-cjk
-          fc-match "Noto Sans CJK KR"
+          sudo apt-get install --yes fonts-nanum fonts-noto-cjk
+          fc-match "Nanum Myeongjo"
 
       - name: Install Tectonic
         uses: wtfjoke/setup-tectonic@v4
