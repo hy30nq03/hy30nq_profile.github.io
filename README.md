@@ -22,7 +22,7 @@
 
 ## 논문
 
-- **Measuring AI Agent Capabilities for Proactive Cyber Defense Under Varying Information Access Conditions**. 이현규·이준용·김누리한(공동 제1저자), 강정민. MobiSec 2026 포스터 채택, 12월 16일 발표 예정. [학회 프로그램](https://easychair.org/smart-program/MobiSec2026/2026-12-16.html#talk:333381)
+- **Measuring AI Agent Capabilities for Proactive Cyber Defense Under Varying Information Access Conditions**. 이현규·이준용·김누리한(공동 제1저자), 강정민. MobiSec 2026 포스터 채택, 12월 16일 공식 프로그램 등재. [학회 프로그램](https://easychair.org/smart-program/MobiSec2026/2026-12-16.html#talk:333381)
 - **MCP 관리 API의 접근통제 취약점 분석 및 검증연구: Dify MCP 사례**. 이준용·이현규·김누리한(공동 제1저자), 강정민. CISC-W 2026, 10월 28일 세션 4-A, 논문 315. [학회 프로그램](https://www.cisc.or.kr/custom/custom)
 
 ## 수상
