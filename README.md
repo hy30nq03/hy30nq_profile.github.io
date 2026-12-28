@@ -14,7 +14,7 @@
 
 - **고려대학교 인공지능사이버보안학과** · 2023–현재
 - **고려대학교 개인정보보호융합전공** · 학·석사 연계과정
-- **과학기술전문사관** · 석사 제3기 후보생
+- **[과학기술전문사관](https://www.rond.or.kr/CmsHome/master02.aspx)** · Research Officers for National Defense (ROND) · 석사트랙 제3기 후보생
 - **SeeCure Lab**
 - **[KUality](https://kuality.kr/)**
 - **[Knights of the SPACE](https://hspace.io/)**
@@ -71,6 +71,7 @@
 | 2026.02–05 | [INC0GNITO FESTIVAL CTF](https://dreamhack.io/ctf/814) · [예선](https://dreamhack.io/ctf/792) | 대학생 보안동아리 연합 INC0GNITO 개최 | 예선·본선 운영 및 출제, 리버싱 문제 Project Incoherence 제작 |
 | 2026.02 | [제5회 한양 해킹방어대회(HCTF with HSPACE)](https://forge.hspace.io/competitions/69770d9ac6511438ead39267) · [주최·운영 안내](https://k-ctf.org/contests/6976e4e9c431b0b53a904204) | 한양대학교 소프트웨어대학 주최 · 학생보안팀 ICEWALL 주관 | 웹 문제 Cipher 출제 |
 | 2025.08 | [SSD CTF](https://github.com/layer7-kr/SSD-CTF-2025-Challenges) | 선린인터넷고등학교 주최·주관 · HSPACE 후원. 세명컴퓨터고·한국디지털미디어고와 3개교 대항전 | 웹 문제 DigitalArt_Gallery 출제 |
+| 2025.08 | [XKSW 연합 세미나 CTF](https://hspace.io/club/events) | 영남대 @Xpert · 고려대 KUality · 서울여대 SWUFORCE · 아주대 Whois 공동 개최 | CTF 문제 검수(8월 25–26일) |
 
 ## 연구과제
 
@@ -79,6 +80,7 @@
 | 2025–2026 | [Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화 연구](https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=013595) | 한국연구재단 글로컬R&D지원 · 고려대학교 세종 SeeCure Lab | LLM을 겨냥한 프롬프트 인젝션·탈옥·학습 데이터 오염 문헌을 조사하고 연차보고서 별첨 작성 |
 | 2026 | [원격 장비관리 통신 프로토콜(TR-069) 보안성 분석 II](https://kiisc.or.kr/bbs/downloadBoardImage?uploadedFileId=13847) | 한국정보보호학회 암호연구회 위탁 · 고려대학교 세종 | 가입자 단말 펌웨어를 수집·비교하고 장비별 분석 결과를 최종보고서 제1장에 정리 |
 | 2026 | AI 시스템 대상 적대적 공격·사고 추적 기술 연구 | 고려대학교 세종산학협력단 수행 · 위탁연구과제 | 연구보조원으로 AI 시스템의 공격 경로 분석 담당 |
+| 2026.08 | 위성 허니팟 및 위성용 보안 부팅·복구 기술 조사 | 고려대학교 SW중심대학 산학공동프로젝트 | 학부 연구생으로 선행연구 2편을 분석하고 조사 자료 제출 |
 
 ## 프로젝트
 
@@ -88,6 +90,7 @@
 | 2026 | [PrivacyGate · AI 코딩 도구의 민감정보 검사](https://github.com/hy30nq/work-experience-2026) | 미래내일 일경험 · 제안기업 ㈜알티자동화 · 백석대학교 산학협력단 | Claude Code와 Codex CLI가 파일을 읽기 전 민감정보를 탐지·마스킹하는 로컬 검사 도구 개발 |
 | 2026 | AI IDE의 Tool/MCP 호출 권한 검증 | 고려대학교 프로젝트학기제 | 팀장. Cursor·Dify·smolagents의 도구 호출 과정을 분석하고 실행 전 권한 검증 방식 제안 |
 | 2025–2026 | [GitCTF · Git 기반 공격·방어 CTF 플랫폼](https://github.com/hy30nq/gitCTF) | HSPACE Knights Frontier 1기 해커톤 · 2025년 행사와 2026년 공개 구현 | 대회 기획·운영, GitHub Issues와 Docker를 연동한 자동 채점·점수판 개발 |
+| 2025 | [PE 파일 기반 악성코드 분류](https://github.com/hy30nq/bigdataSecurity_midterm_project/blob/main/final_report.md) | 고려대학교 빅데이터응용보안 | PE 파일 특성을 분석하고 특성 선택 기법과 분류 모델을 비교 |
 | 2025 | 버그바운티 사례 기반 CTF 플랫폼 | 고용노동부 미래내일 일경험 · 파인더갭 | NestJS 백엔드와 점수판 채점 로직 개발 |
 | 2025 | [SPACE PENTEST · 웹 모의해킹 교육 콘텐츠](https://github.com/hspace-io/SPACE-PENTEST) | Knights of the SPACE | 쇼핑몰 실습 웹사이트와 학습자용 시나리오·해설 제작 |
 | 2025 | [BusinessH4C 레드팀 실습 환경](https://github.com/hy30nq/redteamLab-for-learn) | BusinessH4C Red Team Elite 3 | Vagrant와 Ansible로 Windows·Linux 훈련 환경 구성 자동화 |
@@ -177,7 +180,7 @@
 - **고려대학교 인공지능사이버보안학과** · 학사과정 · 2023–현재
 - **고려대학교 개인정보보호융합전공** · 2024–현재
 - **학·석사 연계과정생**
-- **과학기술전문사관 석사 제3기 후보생**
+- **과학기술전문사관(ROND) 석사트랙 제3기 후보생**
 - **고려대학교 중어중문학과 합격** · 2022
 
 ## 자격 및 언어
@@ -206,4 +209,4 @@
 
 두 문서는 [cv-style.tex](./cv-style.tex)의 서식을 공유합니다. LaTeX 원본과 PDF를 함께 관리하며, GitHub Actions가 Tectonic으로 문서를 빌드해 GitHub Pages에 배포합니다.
 
-2026년 12월 10일 업데이트
+2026년 12월 28일 업데이트
